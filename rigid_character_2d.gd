@@ -1,7 +1,6 @@
 @icon("res://addons/rigid_character_2d/rigid_character_2d.svg")
 class_name RigidCharacter2D
 extends RigidBody2D
-#test change1
 ## A base class for characters that are real [RigidBody2D]s, used like [CharacterBody2D].
 ##
 ## Extend it, set [member velocity] in [method Node._physics_process] (gravity,
